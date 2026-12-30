@@ -31,6 +31,5 @@ I built a real-time infrastructure monitoring environment that simulates a NOC. 
 Linux (Ubuntu Server) * Prometheus * Node Exporter * Grafana * Netdata * Wazuh * pfSense * VirtualBox * Docker * SIEM concepts * Networking fundamentals
 
 ## Contact
-LinkedIn: www.linkedin.com/in/colin-b-3aa53b353 
-Email: humbledcyber@gmail.com
+LinkedIn: www.linkedin.com/in/colin-b-3aa53b353  |  Email: humbledcyber@gmail.com
 
