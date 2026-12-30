@@ -20,7 +20,8 @@ I built a real-time infrastructure monitoring environment that simulates a NOC. 
 - Alerting for infrastructure issues, such as high CPU usage and host downtime
 - Netdata for additional real-time metrics
 
-**Documentation.** [NOC Lab Documentation](./NOC%Lab%20Documentation.md)
+**Documentation.** 
+[NOC Lab Documentation](./NOC%20Lab%20Documentation.md)
 
 ## Other Labs
 - **SOC Lab.** Deployed Wazuh SIEM to monitor endpoint logs and review security alerts in a virtual environment.
